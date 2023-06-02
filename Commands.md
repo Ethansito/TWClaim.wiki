@@ -1,5 +1,3 @@
-# Commands
-
 # Tribe Management
 Tribes in TWClaim are flexible groups of players used to protect land and assign permissions. Players can be the leader of multiple tribes and can be members of multiple tribes. This allows players to be members of multiple towns as well as organizations independent of towns, such as guilds, that have their own protected property. 
 
