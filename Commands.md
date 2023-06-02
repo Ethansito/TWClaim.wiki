@@ -62,11 +62,44 @@ Use promote or demote to switch the perms group a player is assigned to. Promote
 # Claiming
 
 ## Reinforce
+Run the below command to enter reinforcement mode:
+/tribe reinforce [tribe (optional)] 
+
+If a tribe name is not given, blocks will be reinforced personally, meaning only you will have access to them.
+
+To reinforce blocks, hold a reinforcement material in your hand and right click on the blocks you want to reinforce. Reinforcing a block takes 1 of whatever material you are using.
+
 
 ## Fortify
+Run the below command to enter fortify mode:
+/tribe fortify [tribe (optional)]
+
+If a tribe is not given, blocks will be fortified personally, meaning only you will have access to them.
+
+To fortify blocks, have reinforcement materials in your inventory, and place blocks. Reinforcement materials will be used to protect your blocks as you place them. 
 
 ## Claim
+Run the below command to enter claim mode:
+/tribe claim [tribe (optional)]
+
+If a tribe is not given, blocks will be claimed personally, meaning only you will have access to them.
+
+To claim blocks, select a region by left clicking the first corner and right clicking the second corner. Then run /tribe claim confirm to confirm your selection.
+
+If you do not have enough of a single reinforcement material to claim the area, but it would be possible to claim the area with multiple reinforcement materials, you will be asked to confirm once again. Click the green confirm text to confirm claiming with multiple materials.
+
+When a claim is confirmed, the blocks in the selected region, including air, will be reinforced with materials from your inventory. 
 
 ## Tribe Map
+/tribe map
+
+The tribe map allows you to see which blocks are reinforced in an area around the player. Blocks reinforced personally to the player will be represented by green "+" signs, blocks reinforced by a tribe the player belongs to by blue + signs, and any blocks reinforced by other tribes or players with red + signs. White + signs are non-reinforced blocks.
+
+To determine who the owner of a block is, hover over the plus sign to see the name of the tribe or player who reinforced it.
+
+The map is oriented north by default, but this can be adjusted by clicking the desired cardinal direction on the compass. The map is generated from the player's y-level by default, but this can be adjusted by clicking the numbers below the map, which will change the y-level of the map.
 
 ## Inspect
+/tribe inspect
+
+While in inspect mode, clicking on a block will give you its reinforcement information, meaning its owner, its reinforcement material, and its reinforcement durability.
