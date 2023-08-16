@@ -1,0 +1,1 @@
+Range Extenders allow players to make their bastion's area of influence larger. 
