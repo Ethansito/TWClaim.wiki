@@ -24,7 +24,7 @@ Prevents non-members from using ender pearls and chorus fruit in the bastion's r
 Non-members in the bastion radius glow when moving and not sneaking. Fuel cost increases for every player being affected by this upgrade.
 
 ## Range
-The bastion's radius is increased to the next level.
+The range of a bastion can be extended using range extenders.
 
 ## Exp Storage
 Players with permission to interact with the bastion can use it to store experience points. A new experience storage appears on the main bastion menu. Left clicking the icon deposits approximately one level, and right clicking the icon withdraws approximately one level. Shift clicking deposits or withdraws all experience. When the bastion runs out of fuel, any experience stored in it is ejected and can be picked up before it de-spawns. 
